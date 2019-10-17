@@ -7,20 +7,27 @@ Any person that has created a profile with a unique user id.
 ### Follower
 A user that follows another user and can view their mood. The user
 must accept a follow request from the follower beforehand.
+### Participant
+Also a user of the app but seen from the perspective of the user.
 
 # User Profile
 ### User id
 A special set of characters that is used to identify the user.
 ### Password
 A set of characters used to access the account. The minimum length should be 8.
+### User Email
+This is hidden so that only the user may view it. The user may use this in the event
+that they forget their user id or password.
 ### Posts
 The total number of posts the user has made that has been saved by the app and have not been deleted by the user.
 ### Followers
-Displays the total number of followers at the time
+Displays the total number of followers at the time. This feature can be made private by the user.
 ### Following
-Shows the total number of people you are following
+Shows the total number of people you are following. This feature can be made private by the user.
 ### Profile Picture
 An image that is set to a default thumbnail that the user can change to whatever they like.
+### Mood History List
+A list of all of the posts that the user has made, sorted from newest to oldest.
 
 # Performable Actions
 ### Login
@@ -45,6 +52,16 @@ A user can also view all the participants who have accepted their follow request
 A user can find participants using their user id
 
 # Views
+### Login View
+A view that shows up when the app detects that the user is logged out. It asks the
+user to input their unique user id and password in order to login. You can also switch
+to the register screen if the user does not have an account yet. You can also request
+your user id and password to be emailed to you in case you forget.
+### Registration View
+A view that asks you to input a unique user id, password, and email address.
+### Forgot Id/Password
+A view that asks the user to input their email address so that they can have their
+user id and password emailed to them.
 ### Create Mood Event View
 Allows the user to input the details of a mood event that they can choose to post
 ### Home View
@@ -60,10 +77,12 @@ location attached. The user can also switch to view a map showing only the follo
 A post created by a user that contains the following details
 * emoji (indicates the user's mood at the time)
 * reason (optional) (a three-word description)
-* social state (optional) (can be (1) alone, (2) with one person, (3) with two or more people, (4) with a crowd)
+* social state (optional) (can be (1) alone, (2) with one person, (3) with two or more people, or
+***
+ (4) with a crowd)
 * picture (optional) (an image that can be used as a reason by the user to express the reason for their mood)
 ### Mood History
-A list of posts created by the user. This list is only available to view for the user and their followers.
+A list of posts created by the user, sorted from newest to oldest. This list is only available to view for the user and their followers.
 
 # License
 Copyright (c) 2019 CMPUT301F19T31
