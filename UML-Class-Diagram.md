@@ -1,1 +1,1 @@
-<image goes here>
+![](https://drive.google.com/open?id=1tuK3Z8yXkxm2QFu9eHYuDsp6ojaYQYQ6)
