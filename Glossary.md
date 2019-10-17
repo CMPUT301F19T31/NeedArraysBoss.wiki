@@ -55,7 +55,7 @@ Shows the user his/her own profile, as well all the user's posts
 Shows the map API with pins to mark the location of each of the user's mood events that have a
 location attached. The user can also switch to view a map showing only the followers.
 
-# Moods
+# The Mood
 ### Mood Event
 A post created by a user that contains the following details
 * emoji (indicates the user's mood at the time)
