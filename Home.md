@@ -9,4 +9,4 @@ Welcome to the NeedArraysBoss wiki!
 * [User Stories](https://github.com/CMPUT301F19T31/NeedArraysBoss/wiki/User-Stories)
 * User Interface Mockup
 * [Glossary](https://github.com/CMPUT301F19T31/NeedArraysBoss/wiki/Glossary)
-* Work Distribution
+* [Work Distribution](https://github.com/CMPUT301F19T31/NeedArraysBoss/wiki/Work-Distribution)
