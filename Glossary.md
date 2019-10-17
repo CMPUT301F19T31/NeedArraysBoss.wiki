@@ -7,16 +7,48 @@ Any person that has created a profile with a unique user id.
 ### Follower
 A user that follows another user and can view their mood. The user
 must accept a follow request from the follower beforehand.
+
+# User Profile
 ### User id
 A special set of characters that is used to identify the user.
+### Password
+A set of characters used to access the account. The minimum length should be 8.
+### Posts
+The total number of posts the user has made that has been saved by the app and have not been deleted by the user.
+### Followers
+Displays the total number of followers at the time
+### Following
+Shows the total number of people you are following
+### Profile Picture
+An image that is set to a default thumbnail that the user can change to whatever they like.
 
-# Event
+# Performable Actions
+### Login
+A user can log in to the app using a user id and a password
+### Register
+A user can create an account with a user id and a password
+### Create Mood Event
+A user can make an unlimited number of posts at one point in time regarding their mood, social state, etc.
+A mood event without the required fields or an event that hasn't been posted will not be saved.
+### Edit Mood Event
+A user can edit the information on their previous mood events, as well as delete them.
+### Accept/Decline Follow Requests
+A user can choose to accept or decline the follow requests of other participants.
+### Send Follow Requests
+A user can also send a follow request to another participant. They are not allowed to view the mood history of
+other users until they have accepted their follow request.
+### View Followers
+A user can view a list of users that are following them
+
+# Moods
 ### Mood Event
 A post created by a user that contains the following details
 * emoji (indicates the user's mood at the time)
 * reason (optional) (a three-word description)
 * social state (optional) (can be (1) alone, (2) with one person, (3) with two or more people, (4) with a crowd)
 * picture (optional) (an image that can be used as a reason by the user to express the reason for their mood)
+### Mood History
+A list of posts created by the user.
 
 # License
 Copyright (c) 2019 CMPUT301F19T31
@@ -25,4 +57,4 @@ Permission is hereby granted, free of charge, to any person obtaining a copy of 
 
 The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.
 
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
