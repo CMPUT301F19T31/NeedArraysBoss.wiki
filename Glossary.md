@@ -1,0 +1,1 @@
+__User__: Any person or organization that uses * AppName *. A user can be a borrower, an owner, or both.
