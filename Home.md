@@ -8,5 +8,6 @@ Welcome to the NeedArraysBoss wiki!
 # Project Part 2 Deliverables:
 * [User Stories](https://github.com/CMPUT301F19T31/NeedArraysBoss/wiki/User-Stories)
 * User Interface Mockup
+* [UML Diagram](https://github.com/CMPUT301F19T31/NeedArraysBoss/wiki/UML-Class-Diagram)
 * [Glossary](https://github.com/CMPUT301F19T31/NeedArraysBoss/wiki/Glossary)
 * [Work Distribution](https://github.com/CMPUT301F19T31/NeedArraysBoss/wiki/Work-Distribution)
