@@ -77,9 +77,7 @@ location attached. The user can also switch to view a map showing only the follo
 A post created by a user that contains the following details
 * emoji (indicates the user's mood at the time)
 * reason (optional) (a three-word description)
-* social state (optional) (can be (1) alone, (2) with one person, (3) with two or more people, or
-***
- (4) with a crowd)
+* social state (optional) (can be (1) alone, (2) with one person, (3) with two or more people, or (4) with a crowd)
 * picture (optional) (an image that can be used as a reason by the user to express the reason for their mood)
 ### Mood History
 A list of posts created by the user, sorted from newest to oldest. This list is only available to view for the user and their followers.
