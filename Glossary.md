@@ -1,1 +1,7 @@
-__User__: Any person or organization that uses * AppName *. A user can be a borrower, an owner, or both.
+# Mood.io (app name subject to change)
+A social network where users can post their moods.
+# People
+### User
+Any person that has a profile and uses the app.
+### Follower
+A user that follows another user and can view their mood.
