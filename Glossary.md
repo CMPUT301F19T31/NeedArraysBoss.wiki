@@ -39,6 +39,21 @@ A user can also send a follow request to another participant. They are not allow
 other users until they have accepted their follow request.
 ### View Followers
 A user can view a list of users that are following them
+### View Following
+A user can also view all the participants who have accepted their follow requests
+### Find User
+A user can find participants using their user id
+
+# Views
+### Create Mood Event View
+Allows the user to input the details of a mood event that they can choose to post
+### Home View
+Shows the user a list of mood posts made by the participants he/she is following.
+### Profile
+Shows the user his/her own profile, as well all the user's posts
+### Map View
+Shows the map API with pins to mark the location of each of the user's mood events that have a
+location attached. The user can also switch to view a map showing only the followers.
 
 # Moods
 ### Mood Event
@@ -48,7 +63,7 @@ A post created by a user that contains the following details
 * social state (optional) (can be (1) alone, (2) with one person, (3) with two or more people, (4) with a crowd)
 * picture (optional) (an image that can be used as a reason by the user to express the reason for their mood)
 ### Mood History
-A list of posts created by the user.
+A list of posts created by the user. This list is only available to view for the user and their followers.
 
 # License
 Copyright (c) 2019 CMPUT301F19T31
