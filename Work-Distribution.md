@@ -2,3 +2,5 @@
 ### Ridwan
 * UML Diagram
 * User Story
+* Tasks
+* Glossary
