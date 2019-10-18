@@ -8,7 +8,7 @@
 ### Toni
 * User Interface Mockup
 
-##Farish
+## Farish
 * User Interface Mockups - user profile, create mood 
 
 ### Ahnaf
