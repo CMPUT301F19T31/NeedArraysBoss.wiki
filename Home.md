@@ -2,7 +2,7 @@ Welcome to the NeedArraysBoss wiki!
 # Team Members:
 * Ridwan Andalib - andalib
 * <Your Name> - fpunjani
-* <Your Name> - aisida
+* Toni Aisida - aisida
 * Ahnaf Ahmed - ahnaf3
 * <Your Name> - ypatel2
 # Project Part 2 Deliverables:
