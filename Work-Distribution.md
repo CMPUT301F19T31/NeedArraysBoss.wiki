@@ -8,6 +8,9 @@
 ### Toni
 * User Interface Mockup
 
+##Farish
+* User Interface Mockups - user profile, create mood 
+
 ### Ahnaf
 * User Interface
 * Glossary
