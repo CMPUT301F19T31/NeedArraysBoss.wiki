@@ -1,10 +1,10 @@
 Welcome to the NeedArraysBoss wiki!
 # Team Members:
 * Ridwan Andalib - andalib
-* <Your Name> - fpunjani
+* Farish Punjani - fpunjani
 * Toni Aisida - aisida
 * Ahnaf Ahmed - ahnaf3
-* <Your Name> - ypatel2
+* Yash Patel - ypatel2
 # Project Part 2 Deliverables:
 * [User Stories](https://github.com/CMPUT301F19T31/NeedArraysBoss/wiki/User-Stories)
 * [User Interface Mockup](https://github.com/CMPUT301F19T31/NeedArraysBoss/wiki/User-Interface-Mockup)
