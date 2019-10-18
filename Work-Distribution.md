@@ -7,3 +7,8 @@
 
 ### Toni
 * User Interface Mockup
+
+### Ahnaf
+* User Interface
+* Glossary
+* Task and Planning
