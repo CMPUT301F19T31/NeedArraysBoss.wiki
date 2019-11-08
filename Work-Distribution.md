@@ -20,7 +20,7 @@
 * User Interface
 * Product Backlog
 
-# Part 2:
+# Part 3:
 ### Ridwan
 * UML Diagram
 * Navigation
@@ -28,15 +28,18 @@
 ### Toni
 * Login
 * SignUp
+* UserProfile
 
 ## Farish
 * Friends
 * Profile
+* UserSearch
 
 ### Ahnaf
 * Add Mood
 * Edit Mood
 * Delete Mood
+* NavigationBar
 
 ### Yash
 * Map
