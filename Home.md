@@ -11,3 +11,9 @@ Welcome to the NeedArraysBoss wiki!
 * [UML Diagram](https://github.com/CMPUT301F19T31/NeedArraysBoss/wiki/UML-Class-Diagram)
 * [Glossary](https://github.com/CMPUT301F19T31/NeedArraysBoss/wiki/Glossary)
 * [Work Distribution](https://github.com/CMPUT301F19T31/NeedArraysBoss/wiki/Work-Distribution)
+# Project Part 3 Deliverables:
+* [User Stories](https://github.com/CMPUT301F19T31/NeedArraysBoss/wiki/User-Stories)
+* [User Interface Mockup](https://github.com/CMPUT301F19T31/NeedArraysBoss/wiki/User-Interface-Mockup)
+* [UML Diagram](https://github.com/CMPUT301F19T31/NeedArraysBoss/wiki/UML-Class-Diagram)
+* [Glossary](https://github.com/CMPUT301F19T31/NeedArraysBoss/wiki/Glossary)
+* [Work Distribution](https://github.com/CMPUT301F19T31/NeedArraysBoss/wiki/Work-Distribution)
