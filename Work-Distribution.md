@@ -23,7 +23,8 @@
 # Part 3:
 ### Ridwan
 * UML Diagram
-* Navigation
+* Navigation Bar
+* Javadoc
 
 ### Toni
 * Login
@@ -39,7 +40,8 @@
 * Add Mood
 * Edit Mood
 * Delete Mood
-* NavigationBar
+* Navigation Bar
+* Javadoc
 
 ### Yash
 * Map
