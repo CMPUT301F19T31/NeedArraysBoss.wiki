@@ -133,3 +133,4 @@
 | Description | As a participant, I want to see a map of the mood events (showing their emotional states and the username) from my mood following list (that have locations) so that I have a spatial visualization of the moods of the users that I'm following. |
 | Story Points | 12 |
 | Risk Level | medium |
+- [ ]
