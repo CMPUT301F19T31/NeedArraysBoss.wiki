@@ -1,6 +1,6 @@
 ### Moods
 
-| __Types__    | __Description__|
+| __Types__    | __Description__- [ ]|
 |--------------|-------------|
 | User Story ID| US 01.01.01 |
 | Description | As a participant, I want to add a mood event to my mood history, each event with the current date and time, a required emotional state, optional reason, and optional social situation so that my followers and I can view it. |
