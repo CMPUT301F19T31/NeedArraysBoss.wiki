@@ -40,7 +40,7 @@
 
 | __Types__    | __Description__|
 |--------------|-------------|
-| User Story ID| US 02.01.01 |
+| User Story ID| US 02.01.01 :heavy_check_mark: |
 | Description | As a participant, I want to express the reason why for a mood event using a brief textual explanation (no more than 20 characters or 3 words) so that my followers and I know/remember the reason for my mood. |
 | Story Points | 3 |
 | Risk Level | low |
@@ -48,7 +48,7 @@
 | __Types__    | __Description__|
 |--------------|-------------|
 | User Story ID| US 02.02.01 |
-| Description | As a participant, I want to express the reason why for a mood event using a photograph so that I can express my reason in details. |
+| Description | As a participant, I want to express the reason why for a mood event using a photograph so that I can express my reason in detail. |
 | Story Points | 8 |
 | Risk Level | low |
 
@@ -64,8 +64,8 @@
 
 | __Types__    | __Description__|
 |--------------|-------------|
-| User Story ID| US 03.01.01 |
-| Description | As a user, I want a profile with a unique username so that there are not duplicates of the user identifier. |
+| User Story ID| US 03.01.01 :heavy_check_mark: |
+| Description | As a user, I want a profile with a unique username so that there are no duplicates of the user identifier. |
 | Story Points | 8 |
 | Risk Level | high |
 
