@@ -31,7 +31,7 @@
 | __Types__    | __Description__|
 |--------------|-------------|
 | User Story ID| US 01.05.01 :heavy_check_mark: |
-| Description | As a participant, I want to delete a given mood event of mine so that it can no longer be viewed be me or my followers. |
+| Description | As a participant, I want to delete a given mood event of mine so that it can no longer be viewed by me or my followers. |
 | Story Points | 4 |
 | Risk Level | high |
 
@@ -47,7 +47,7 @@
 
 | __Types__    | __Description__|
 |--------------|-------------|
-| User Story ID| US 02.02.01 |
+| User Story ID| US 02.02.01 :heavy_check_mark: |
 | Description | As a participant, I want to express the reason why for a mood event using a photograph so that I can express my reason in detail. |
 | Story Points | 8 |
 | Risk Level | low |
@@ -105,7 +105,7 @@
 
 | __Types__    | __Description__|
 |--------------|-------------|
-| User Story ID| US 05.03.01 |
+| User Story ID| US 05.03.01 :heavy_check_mark: |
 | Description | As a participant, I want to view as a list the most recent mood events of the other participants I am granted to follow, sorted by date and time, in reverse chronological order (most recent coming first) so that I can keep track the moods of the users that I'm following. |
 | Story Points | 8 |
 | Risk Level | high |
