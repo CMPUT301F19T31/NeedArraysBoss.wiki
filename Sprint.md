@@ -36,6 +36,11 @@ Address the feedback given by our TA from our meeting on 25/11/2019-
 3. Sprints updated  ✔
 4. Bugs crashing the application solved  ✔ 
 
+We have implemented the following features that serve as an add-on to the already provided user stories on the project :
+ 
+View recent mood events of all the people that the user is following  ✔ 
+Add Google and Facebook Sign in option  ✔ 
+
 
  
 
