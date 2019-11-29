@@ -82,7 +82,7 @@ A post created by a user that contains the following details
 ### Mood History
 A list of posts created by the user, sorted from newest to oldest. This list is only available to view for the user and their followers.
 
-# License
+# MIT License
 Copyright (c) 2019 CMPUT301F19T31
 
 Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the "Software"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:
