@@ -81,7 +81,7 @@
 
 | __Types__    | __Description__|
 |--------------|-------------|
-| User Story ID| US 04.02.01 |
+| User Story ID| US 04.02.01  ✔️ |
 | Description | As a participant, I want to filter my mood history list to show only mood events with a particular emotional state so that I can find the mood I'm looking for. |
 | Story Points | 8 |
 | Risk Level | medium |
