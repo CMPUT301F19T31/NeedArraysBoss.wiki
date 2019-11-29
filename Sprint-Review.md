@@ -1,3 +1,27 @@
+**Sprint 1**
+
+In this sprint we cover the following deliverables, as mentioned in Project part 2 and started working on Project part 3 -
+
+Product Backlog 
+We formed the initial partial user stories into a backlog of product's requirements.For each user story, we described its rationale, its estimated size in story points, and risk level (i.e., low, medium, or high).
+
+User Interface Mockups and Storyboard Sequences: We presented the layout of our main user interface and major dialogs. Also included are diagram storyboard sequences of using the application, with transitions between different states of the user interface, caused by the user manipulating the controls or providing input.
+
+Object-Oriented Analysis: Made a UML diagram which showed the foundation of our initial code base. 
+Glossary and Information Sources: Defined all the terminology within the application domain.
+
+Project part 3 initial progress - 
+
+Added XML files for Profile, Add Mood event, Log in and Sign up 
+
+Change color of text on Spinner
+
+Use emoticons and color
+
+Each mood event should have a color depicting mood, as well as an emoji.
+
+--------------------------------------------------------------------------------------------------------------------------
+
 **Sprint 2**
 
 In this sprint, we start working on our application and made progress on the following areas-
@@ -19,6 +43,7 @@ Provide test cases for project part 3
 Update the product backlog requirements
 
 The review on November 8th seemed to show us what areas did we need to work on. One important feedback we received from the TA was to switch our database from Realtime to Firesore. This review included a lot of suggestions which we have successfully worked on in our Sprint 3. 
+--------------------------------------------------------------------------------------------------------------------------
 
 **Sprint 3**
 This is the final sprint for the application - 'MoodTracker'. Here -
