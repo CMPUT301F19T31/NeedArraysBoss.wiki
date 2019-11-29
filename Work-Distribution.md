@@ -66,6 +66,7 @@
 * Update Sprints
 * Follow User Profile
 * User Search
+* UML Diagram
 
 ### Ahnaf
 * Logout
