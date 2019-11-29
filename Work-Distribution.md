@@ -45,3 +45,42 @@
 
 ### Yash
 * Map
+
+# Part 4:
+### Ridwan
+* UML Diagram
+* UI and Unit Tests
+* Follower and Following
+* Database
+* Unfollow
+* Notifications
+* User Stories
+
+### Toni
+* Signup and Validation
+* Profile and Profile Image
+* Update UI Mockups
+* Google Sign In
+
+## Farish
+* Update Sprints
+* Follow User Profile
+* User Search
+
+### Ahnaf
+* Logout
+* Mood Filter
+* Mood Image
+* Image Compression
+* Profile Picture
+* Database
+* User and Follower Mood History Tabs
+* Profile Edit
+* Unique Username Check
+* Follower List
+
+### Yash
+* User Mood Map
+* Follower Mood Map
+* Cluster Marker
+* Geolocation
