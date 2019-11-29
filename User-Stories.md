@@ -81,7 +81,7 @@
 
 | __Types__    | __Description__|
 |--------------|-------------|
-| User Story ID| US 04.02.01  ✔️ |
+| User Story ID| US 04.02.01 :heavy_check_mark: |
 | Description | As a participant, I want to filter my mood history list to show only mood events with a particular emotional state so that I can find the mood I'm looking for. |
 | Story Points | 8 |
 | Risk Level | medium |
@@ -91,14 +91,14 @@
 
 | __Types__    | __Description__|
 |--------------|-------------|
-| User Story ID| US 05.01.01 |
+| User Story ID| US 05.01.01 :heavy_check_mark: |
 | Description | As a participant, I want to ask another participant to follow their most recent mood event so that I can also view the moods of other users. |
 | Story Points | 8 |
 | Risk Level | high |
 
 | __Types__    | __Description__|
 |--------------|-------------|
-| User Story ID| US 05.02.01 |
+| User Story ID| US 05.02.01 :heavy_check_mark: |
 | Description | As a participant, I want to grant another participant permission to follow my most recent mood event so that they can view my moods. |
 | Story Points | 8 |
 | Risk Level | high |
@@ -115,21 +115,21 @@
 
 | __Types__    | __Description__|
 |--------------|-------------|
-| User Story ID| US 06.01.01 |
+| User Story ID| US 06.01.01 :heavy_check_mark: |
 | Description | As a participant, I want to optionally attach my current location to a mood event so that I can keep track of where I was. |
 | Story Points | 10 |
 | Risk Level | medium |
 
 | __Types__    | __Description__|
 |--------------|-------------|
-| User Story ID| US 06.02.01 |
+| User Story ID| US 06.02.01 :heavy_check_mark: |
 | Description | As a participant, I want to see a map of the mood events (showing their emotional states) from my mood history list (that have locations) so that I have a spatial visualization of my moods. |
 | Story Points | 12 |
 | Risk Level | medium |
 
 | __Types__    | __Description__|
 |--------------|-------------|
-| User Story ID| US 06.03.01 |
+| User Story ID| US 06.03.01 :heavy_check_mark: |
 | Description | As a participant, I want to see a map of the mood events (showing their emotional states and the username) from my mood following list (that have locations) so that I have a spatial visualization of the moods of the users that I'm following. |
 | Story Points | 12 |
 | Risk Level | medium |
