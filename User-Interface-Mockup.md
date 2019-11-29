@@ -4,4 +4,4 @@
 
 # Case Flows
 
-![Story Board](https://user-images.githubusercontent.com/46573671/67125819-d7e39600-f1b2-11e9-8380-894b7ba05a6c.png)
+![Story Board (1)](https://user-images.githubusercontent.com/46573671/69881054-fbf1c700-1288-11ea-8b70-4d4bd829dcf3.png)
