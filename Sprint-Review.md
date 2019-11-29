@@ -1,3 +1,26 @@
+**Sprint 2**
+
+In this sprint, we start working on our application and made progress on the following areas-
+
+User can sign up a new user
+
+User can log in to the application after signing up
+
+User can see his own location on the map
+
+User can look up other people on the search view
+
+User can add a mood and set fields for reason, image etc. 
+
+User can set a social situation while adding a mood
+
+Provide test cases for project part 3
+
+Update the product backlog requirements
+
+The review on November 8th seemed to show us what areas did we need to work on. One important feedback we received from the TA was to switch our database from Realtime to Firesore. This review included a lot of suggestions which we have successfully worked on in our Sprint 3. 
+
+**Sprint 3**
 This is the final sprint for the application - 'MoodTracker'. Here -
 
 We address all the problems that we faced in Sprint 2 and Sprint 1.
