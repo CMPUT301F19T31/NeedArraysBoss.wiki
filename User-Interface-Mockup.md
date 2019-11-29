@@ -1,6 +1,6 @@
 # Story Board Screen Descriptions
 
-![Story Line-1](https://user-images.githubusercontent.com/46573671/67083018-95d93680-f157-11e9-8a23-f724fdb4730d.png)
+![Story](https://user-images.githubusercontent.com/46573671/69881472-69522780-128a-11ea-9d2e-6f639b3d9548.png)
 
 # Case Flows
 
