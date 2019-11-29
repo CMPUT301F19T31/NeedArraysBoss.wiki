@@ -4,6 +4,7 @@ We address all the problems that we faced in Sprint 2 and Sprint 1.
 
 Goals and Objectives- 
 1.Complete all the user log requirements mentioned in the project description✔
+
 2.Provide the updated Test Cases, UML, User Mockups and Glossary✔
  
 Address the feedback given by our TA from our meeting on 8/11/2019-
@@ -27,7 +28,9 @@ Address the feedback given by our TA from our meeting on 8/11/2019-
  
 Bugs solved -
 User must log in again if the application is uninstalled  ✔
+
 Application should not crash when you rotate the phone  ✔
+
 Pressing back button on the login page should not crash the application  ✔
 
 Address the feedback given by our TA from our meeting on 25/11/2019-
