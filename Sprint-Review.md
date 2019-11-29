@@ -43,6 +43,8 @@ Provide test cases for project part 3
 Update the product backlog requirements
 
 The review on November 8th seemed to show us what areas did we need to work on. One important feedback we received from the TA was to switch our database from Realtime to Firesore. This review included a lot of suggestions which we have successfully worked on in our Sprint 3. 
+
+
 --------------------------------------------------------------------------------------------------------------------------
 
 **Sprint 3**
