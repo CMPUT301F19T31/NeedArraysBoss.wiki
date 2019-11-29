@@ -1,4 +1,4 @@
-# Mood.io (app name subject to change)
+# Mood Tracker
 A social network where users can post their moods.
 
 # People
