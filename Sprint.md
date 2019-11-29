@@ -1,3 +1,47 @@
+This is the final sprint for the application - 'MoodTracker'. Here -
+
+We address all the problems that we faced in Sprint 2 and Sprint 1.
+
+Goals and Objectives- 
+1.Complete all the user log requirements mentioned in the project description✔
+2.Provide the updated Test Cases, UML, User Mockups and Glossary✔
+ 
+Address the feedback given by our TA from our meeting on 8/11/2019-
+1. Adding a profile picture during sign up must be optional  ✔
+2. Getting a logo app is optional ✔ 
+3. Different colors for different moods ✔
+4. Consistency in emoticons in mood events ✔
+5. Filter for displaying moods ✔
+6. Map should display location of mood events ✔
+7. Once user signs up, it should directly take the user to the homepage ✔
+8. Display the number of followers and the number of people which the user is following on the profile fragment.✔
+9. Implement the search fragment ✔
+10. Implement test cases ✔
+11. Display the time and date when the mood was posted ✔
+12. Implement Google and Facebook sign up ✔
+13. Add a checkbox for allowing the mood to share user’s location✔
+14. Add a permission query to view other user’s mood✔
+15.  Add a tab for viewing mood events of the people the user follows(optional)✔
+16. Tag users while adding a mood event✔
+17. Mood events should open up a fragment which should show more details about the mood✔
+ 
+Bugs solved -
+User must log in again if the application is uninstalled  ✔
+Application should not crash when you rotate the phone  ✔
+Pressing back button on the login page should not crash the application  ✔
+
+Address the feedback given by our TA from our meeting on 25/11/2019-
+1. Licenses updated  ✔
+2. UML updated  ✔
+3. Sprints updated  ✔
+4. Bugs crashing the application solved  ✔ 
+
+
+ 
+
+
+
 [Sprint.xls](https://github.com/CMPUT301F19T31/NeedArraysBoss/blob/master/doc/Sprint%20project%203.xlsx)
 
 ![](https://github.com/CMPUT301F19T31/NeedArraysBoss/blob/master/doc/sprint.PNG)
+
