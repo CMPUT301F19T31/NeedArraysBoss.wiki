@@ -48,6 +48,7 @@ The review on November 8th seemed to show us what areas did we need to work on. 
 --------------------------------------------------------------------------------------------------------------------------
 
 **Sprint 3**
+
 This is the final sprint for the application - 'MoodTracker'. Here -
 
 We address all the problems that we faced in Sprint 2 and Sprint 1.
