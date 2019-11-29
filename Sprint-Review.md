@@ -95,7 +95,7 @@ We have implemented the following features that serve as an add-on to the alread
  
 View recent mood events of all the people that the user is following  ✔ 
 
-Add Google and Facebook Sign in option  ✔ 
+Add Google  Sign in option  ✔ 
 
 
  
