@@ -102,7 +102,6 @@ Add Google and Facebook Sign in option  ✔
 
 
 
-[https://github.com/CMPUT301F19T31/NeedArraysBoss/blob/master/doc/Project%204.xlsx](Sprint Review - Mood Tracker)
-
+[Sprint Review - Mood Tracker](https://github.com/CMPUT301F19T31/NeedArraysBoss/blob/master/doc/Project%204.xlsx)
 ![Sprint Review - Mood Tracker](https://github.com/CMPUT301F19T31/NeedArraysBoss/blob/master/doc/Project%204.PNG)
 
